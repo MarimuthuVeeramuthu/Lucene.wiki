@@ -13,3 +13,10 @@ Welcome to the Lucene wiki!
 * Lucene formerly included a number of sub-projects, such as Lucene.NET, Mahout, Tika and Nutch. These three are now independent top-level projects.
 * In March 2010, the Apache Solr search server joined as a Lucene sub-project, merging the developer communities.
 * Version 4.0 was released on October 12, 2012.
+### Features and common use
+* While suitable for any application that requires full text indexing and searching capability, Lucene has been widely recognized for its utility in the implementation of Internet search engines and local, single-site searching.
+* Lucene includes a feature to perform a __fuzzy search based__ on edit distance.
+* Lucene has also been used to implement recommendation systems.
+* At the core of Lucene's logical architecture is the idea of a document containing fields of text.
+  * This flexibility allows Lucene's API to be independent of the file format. Text from PDFs, HTML, Microsoft Word, Mind Maps, and OpenDocument documents, as well as many others (except images), can all be indexed as long as their textual information can be extracted
+
