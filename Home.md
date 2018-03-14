@@ -1,4 +1,4 @@
-Welcome to the Lucene wiki!
+### Welcome to the Lucene wiki!
 
 * Lucene is a full-text search library in Java which makes it easy to add search functionality to an application or website.
 * Apache Lucene is a free and open-source information retrieval software library, originally written completely in Java by Doug Cutting.
@@ -33,7 +33,6 @@ Welcome to the Lucene wiki!
   * Kinosearch — a search engine written in Perl and C[19] and a loose port of Lucene.[20] The Socialtext wiki software uses this search engine,[19] and so does the MojoMojo wiki.[21] It is also used by the Human Metabolome Database (HMDB)[22] and the Toxin and Toxin-Target Database (T3DB).[23]
   * Apache Lucy is a successor project of both KinoSearch and Ferret, being jointly developed by the authors of these and having bindings in both Perl and Ruby.[24][25]
   * Luke — A Java-based GUI for Lucene which allows you to display and modify indexes.[26]
-![](D:\Software\Lucene\Images\LArchitech.JPG)
 
 ### How search application works
 * Acquire Raw Content
