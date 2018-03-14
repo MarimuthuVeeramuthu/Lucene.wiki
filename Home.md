@@ -34,3 +34,25 @@ Welcome to the Lucene wiki!
   * Apache Lucy is a successor project of both KinoSearch and Ferret, being jointly developed by the authors of these and having bindings in both Perl and Ruby.[24][25]
   * Luke — A Java-based GUI for Lucene which allows you to display and modify indexes.[26]
 ![](D:\Software\Lucene\Images\LArchitech.JPG)
+
+### How search application works
+* Acquire Raw Content
+* Build the document
+* Analyze the document
+* Indexing the document
+* User Interface for Search
+* Build Query
+* Search Query
+* Render Results
+
+### Lucene Architecture
+
+User Interface
+`|-Search
+|-Index--Storage
+   |--Access Index
+   |--Maintenance Index`
+### Lucene API
+* org.apache.lucene.analysis
+* org.apache.lucene.index
+* org.apache.lucene.search
