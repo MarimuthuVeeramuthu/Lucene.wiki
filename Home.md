@@ -47,6 +47,7 @@
 ![arch](https://github.com/MarimuthuVeeramuthu/Lucene/blob/master/arch.png)
 
 ### Lucene API
+* org.apache.lucene.document
 * org.apache.lucene.analysis
 * org.apache.lucene.index
 * org.apache.lucene.search
