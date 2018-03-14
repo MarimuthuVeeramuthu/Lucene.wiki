@@ -45,7 +45,7 @@
 * Render Results
 
 ### Lucene Architecture
-
+![arch](https://github.com/MarimuthuVeeramuthu/Lucene/arch.PNG)
 User Interface
 `|-Search
 |-Index--Storage
