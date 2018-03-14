@@ -45,11 +45,7 @@
 
 ### Lucene Architecture
 ![arch](https://github.com/MarimuthuVeeramuthu/Lucene/blob/master/arch.png)
-User Interface
-`|-Search
-|-Index--Storage
-   |--Access Index
-   |--Maintenance Index`
+
 ### Lucene API
 * org.apache.lucene.analysis
 * org.apache.lucene.index
