@@ -18,6 +18,17 @@
 * Lucene has also been used to implement recommendation systems.
 * At the core of Lucene's logical architecture is the idea of a document containing fields of text.
   * This flexibility allows Lucene's API to be independent of the file format. Text from PDFs, HTML, Microsoft Word, Mind Maps, and OpenDocument documents, as well as many others (except images), can all be indexed as long as their textual information can be extracted
+### Powerful, Accurate and Efficient Search Algorithms
+* ranked searching -- best results returned first
+* many powerful query types: phrase queries, wildcard queries, proximity queries, range queries and more
+* fielded searching (e.g. title, author, contents)
+* sorting by any field
+* multiple-index searching with merged results
+* allows simultaneous update and searching
+* flexible faceting, highlighting, joins and result grouping
+* fast, memory-efficient and typo-tolerant suggesters
+* pluggable ranking models, including the Vector Space Model and Okapi BM25
+* configurable storage engine (codecs)
 ### Lucene-based projects
 * Lucene itself is just an indexing and search library and does not contain crawling and HTML parsing functionality. However, several projects extend Lucene's capability:
   * Apache Nutch — provides web crawling and HTML parsing[citation needed]
